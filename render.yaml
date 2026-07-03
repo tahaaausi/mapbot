@@ -1,0 +1,12 @@
+# این فایل اختیاری است. اگر آن را در ریشه ریپازیتوری قرار دهید،
+# هنگام ساخت سرویس جدید در Render می‌توانید گزینه "Apply from render.yaml"
+# را بزنید تا تنظیمات زیر به‌صورت خودکار اعمال شود (به‌جای پر کردن دستی فرم‌ها).
+
+services:
+  - type: web
+    name: mapbot
+    runtime: docker
+    plan: free
+    envVars:
+      - key: BOT_TOKEN
+        sync: false   # مقدار آن را در پنل Render به‌صورت دستی و امن وارد کنید
